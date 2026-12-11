@@ -212,8 +212,6 @@ h1 em { font-style: normal; color: var(--naranja); }
 /* Llamada final */
 .llamada { position: relative; overflow: hidden; background: var(--fondo-2); border-top: 1px solid var(--linea); }
 .llamada .contenedor { display: grid; grid-template-columns: 1.2fr .8fr; gap: 3rem; align-items: center; padding-block: 6rem; }
-.llamada .telefono { display: inline-block; font-size: clamp(2.2rem, 6vw, 4.5rem); font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -.03em; line-height: 1; margin: .5rem 0 1.6rem; transition: color .3s; }
-.llamada .telefono:hover { color: var(--naranja); }
 @media (max-width: 900px) { .llamada .contenedor { grid-template-columns: 1fr; padding-block: 4.5rem; } }
 
 /* Pie */
