@@ -82,7 +82,8 @@ if (fotos.length > 1 && control) {
 // Contador de cifras de 0 al valor (idea de Count Up de react-bits)
 document.querySelectorAll('[data-contar]').forEach((el) => { el.textContent = '0'; });
 const contar = (el) => {
-  const fin = +el.dataset.contar;
+  // data-desde="AAAA": cuenta los años desde la fundación y se actualiza sola cada año
+  const fin = el.dataset.desde ? new Date().getFullYear() - el.dataset.desde : +el.dataset.contar;
   const dur = 2200;
   let t0;
   const paso = (t) => {
