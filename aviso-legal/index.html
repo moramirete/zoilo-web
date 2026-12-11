@@ -10,15 +10,16 @@
   <link rel="icon" href="/favicon.ico?v=3">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
   <link rel="stylesheet" href="/css/estilo.css">
-  <script>document.documentElement.classList.add('js')</script>
+  <script>document.documentElement.classList.add('js');try{if(!sessionStorage.carga&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.carga=1;document.documentElement.classList.add('carga')}}catch(e){}</script>
   <script src="/js/main.js" type="module"></script>
 </head>
 <body>
+  <div class="velo-carga" aria-hidden="true"><img src="/img/logo-carga.svg" alt="" width="240" height="240"></div>
 <!-- shortcut: cabecera y pie copiados en cada página; si pasa de ~10 páginas, pasar a Astro (sigue dando HTML estático) -->
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
   <div class="contenedor">
-    <a class="marca" href="/"><img src="/img/logo.webp" alt="Zoilo Constructores, inicio" width="56" height="56"></a>
+    <a class="marca" href="/"><img src="/img/logo.svg" alt="Zoilo Constructores, inicio" width="56" height="56"></a>
     <button class="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav class="menu" id="menu" aria-label="Principal">
       <ul>
@@ -69,7 +70,7 @@
 <footer class="pie">
   <div class="contenedor">
     <div class="pie-arriba">
-      <a class="marca" href="/"><img src="/img/logo.webp" alt="Zoilo Constructores, inicio" width="72" height="72"></a>
+      <a class="marca" href="/"><img src="/img/logo.svg" alt="Zoilo Constructores, inicio" width="72" height="72"></a>
       <p class="pie-lema">Comprometidos por un servicio de calidad para nuestros clientes.</p>
     </div>
     <div class="columnas">

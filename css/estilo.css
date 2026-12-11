@@ -305,3 +305,9 @@ h1 em { font-style: normal; color: var(--naranja); }
   .cinta-pista { animation-duration: 90s; }
 }
 @keyframes solo-opacidad { to { opacity: 1; } }
+
+/* Pantalla de carga: solo la primera página de cada visita; se quita sola con CSS */
+.velo-carga { display: none; }
+.carga .velo-carga { display: grid; place-items: center; position: fixed; inset: 0; z-index: 1000; background: #23292e; animation: fuera-carga .5s 1.8s forwards; }
+.velo-carga img { width: min(240px, 55vw); height: auto; }
+@keyframes fuera-carga { to { opacity: 0; visibility: hidden; } }
