@@ -1,7 +1,7 @@
 # Panel de Pages CMS (app.pagescms.org): el gerente añade obras sin tocar código.
 media:
-  input: img/obras/subidas
-  output: /img/obras/subidas
+  input: img/obras
+  output: /img/obras
   extensions: [jpg, jpeg, png, webp]
   maxsize: 8MB
   rename: safe
