@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zoiloconstructor.es/sitemap.xml

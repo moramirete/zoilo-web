@@ -1,0 +1,46 @@
+# Panel de Pages CMS (app.pagescms.org): el gerente añade obras sin tocar código.
+media:
+  input: img/obras/subidas
+  output: /img/obras/subidas
+  extensions: [jpg, jpeg, png, webp]
+  maxsize: 8MB
+  rename: safe
+
+content:
+  - name: obras
+    label: Obras
+    description: "Cada obra sale en Proyectos. Las 6 últimas de la lista salen también en la portada (la última añadida, primero)."
+    type: file
+    path: datos/obras.json
+    list: true
+    fields:
+      - name: titulo
+        label: Nombre de la obra
+        type: string
+        required: true
+        options:
+          maxlength: 80
+      - name: sector
+        label: Sector
+        type: select
+        required: true
+        options:
+          values: [Reformas, Viviendas y promociones, Obra nueva, Hostelería, Industria, Centros educativos, Sector sanitario, Parkings]
+      - name: descripcion
+        label: Descripción corta (opcional)
+        description: "Una o dos frases. Nada de precios, costes ni datos del cliente."
+        type: string
+        options:
+          maxlength: 300
+      - name: fotos
+        label: Fotos (la primera es la portada)
+        type: image
+        required: true
+        options:
+          multiple:
+            max: 12
+      - name: publicada
+        label: Publicada
+        description: "Desmárcala para ocultar la obra sin borrarla."
+        type: boolean
+        default: true

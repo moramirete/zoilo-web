@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Zoilo Constructores</title>
+  <meta name="description" content="Pide presupuesto a Zoilo Constructores: teléfono 968 864 094, info@zoiloconstructor.es, Camino de los Garres 39, Murcia.">
+  <meta name="theme-color" content="#0b0d0f">
+  <link rel="canonical" href="https://zoiloconstructor.es/contacto/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/js/main.js" type="module"></script>
+</head>
+<body>
+<!-- shortcut: cabecera y pie copiados en cada página; si pasa de ~10 páginas, pasar a Astro (sigue dando HTML estático) -->
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="/"><img src="/img/logo.webp" alt="Zoilo Constructores, inicio" width="56" height="56"></a>
+    <button class="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/sectores/">Sectores</a></li>
+        <li><a href="/proyectos/">Proyectos</a></li>
+        <li><a href="/contacto/" aria-current="page">Contacto</a></li>
+      </ul>
+      <a class="boton boton-naranja" href="/contacto/">Pedir presupuesto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="cabecera-pagina">
+    
+    <div class="contenedor">
+      <p class="antetitulo aparece">Contacto</p>
+      <h1 class="partido">Cuéntanos tu <em>obra</em></h1>
+      <p class="aparece">Llámanos, escríbenos o déjanos un mensaje y te respondemos lo antes posible.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor dos-columnas" style="align-items:start">
+      <div>
+        <ul class="datos-contacto">
+          <li class="revelar"><span>Teléfono</span><a href="tel:+34968864094">968 864 094</a></li>
+          <li class="revelar"><span>Correo</span><a href="mailto:info@zoiloconstructor.es">info@zoiloconstructor.es</a></li>
+          <li class="revelar"><span>Dirección</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=37.966639,-1.105222" rel="noopener">Camino de los Garres, 39<br>30012 Murcia</a><br><a class="boton boton-borde" style="font-size:.9rem;margin-top:1rem" href="https://www.google.com/maps/dir/?api=1&amp;destination=37.966639,-1.105222" rel="noopener">Cómo llegar <span class="flecha" aria-hidden="true">→</span></a></li>
+          <li class="revelar"><span>Redes</span><a href="https://www.instagram.com/zoiloconstructores/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <form class="formulario revelar" name="contacto" method="POST" action="/contacto/gracias/" data-netlify="true" netlify-honeypot="web">
+        <input type="hidden" name="form-name" value="contacto">
+        <p class="oculto"><label>No rellenar <input name="web" tabindex="-1" autocomplete="off"></label></p>
+        <h2 style="font-size:1.6rem;margin:0">Pide presupuesto</h2>
+        <label>Nombre <input name="nombre" required autocomplete="name"></label>
+        <label>Teléfono <input name="telefono" type="tel" required autocomplete="tel"></label>
+        <label>Correo electrónico <input name="correo" type="email" autocomplete="email"></label>
+        <label>¿Qué necesitas? <textarea name="mensaje" required placeholder="Tipo de obra, dirección, plazos…"></textarea></label>
+        <label class="casilla"><input type="checkbox" name="privacidad" required> <span>He leído la <a href="/privacidad/">política de privacidad</a> y acepto que tratéis mis datos para responder a mi consulta.</span></label>
+        <p class="nota">Responsable: Construcciones Zoilo e Hijo, S.L. Finalidad: responder a tu consulta. Derechos: acceso, rectificación, supresión y demás, en info@zoiloconstructor.es. Más información en la política de privacidad.</p>
+        <button class="boton boton-naranja" type="submit">Enviar mensaje <span class="flecha" aria-hidden="true">→</span></button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie-arriba">
+      <a class="marca" href="/"><img src="/img/logo.webp" alt="Zoilo Constructores, inicio" width="72" height="72"></a>
+      <p class="pie-lema">Comprometidos por un servicio de calidad para nuestros clientes.</p>
+    </div>
+    <div class="columnas">
+      <div>
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="tel:+34968864094">968 864 094</a></li>
+          <li><a href="mailto:info@zoiloconstructor.es">info@zoiloconstructor.es</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=37.966639,-1.105222" rel="noopener">Camino de los Garres, 39<br>30012 Murcia</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Web</h3>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/sectores/">Sectores</a></li>
+          <li><a href="/proyectos/">Proyectos</a></li>
+          <li><a href="/contacto/">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="/privacidad/">Privacidad</a></li>
+          <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/declaracion-de-accesibilidad/">Accesibilidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/zoiloconstructores/" rel="noopener">Instagram ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="pie-gigante" aria-hidden="true">ZOILO</p>
+    <div class="legal">
+      <span>© Construcciones Zoilo e Hijo, S.L. · CIF B30533418</span>
+      <span>Murcia · Construcción, reformas y mantenimiento</span>
+    </div>
+  </div>
+  <!-- Kit Digital: quitar solo cuando Carmen confirme que terminó la obligación de publicidad -->
+  <div class="kit">
+    <img src="/img/kit-digital.png" alt="Financiado por la Unión Europea, NextGenerationEU. Plan de Recuperación, Transformación y Resiliencia. Kit Digital" width="768" height="89" loading="lazy">
+  </div>
+</footer>
+</body>
+</html>

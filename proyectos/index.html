@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | Zoilo Constructores</title>
+  <meta name="description" content="Galería de obras de Zoilo Constructores: reformas de viviendas, hostelería, sector sanitario y parkings.">
+  <meta name="theme-color" content="#0b0d0f">
+  <link rel="canonical" href="https://zoiloconstructor.es/proyectos/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/js/main.js" type="module"></script>
+</head>
+<body>
+<!-- shortcut: cabecera y pie copiados en cada página; si pasa de ~10 páginas, pasar a Astro (sigue dando HTML estático) -->
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="/"><img src="/img/logo.webp" alt="Zoilo Constructores, inicio" width="56" height="56"></a>
+    <button class="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/sectores/">Sectores</a></li>
+        <li><a href="/proyectos/" aria-current="page">Proyectos</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+      <a class="boton boton-naranja" href="/contacto/">Pedir presupuesto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="cabecera-pagina">
+    <img src="/img/obras/reforma-garres-7.webp" alt="" fetchpriority="high">
+    <div class="contenedor">
+      <p class="antetitulo aparece">Proyectos</p>
+      <h1 class="partido">Obras que hablan por <em>nosotros</em></h1>
+      <p class="aparece">Una selección de trabajos terminados: viviendas, locales, clínicas y parkings.</p>
+    </div>
+  </section>
+  <section class="seccion" style="padding-top:3rem">
+    <div class="contenedor">
+      <div class="filtros" role="group" aria-label="Filtrar por sector"><button type="button" aria-pressed="true" data-filtro="">Todos</button><button type="button" aria-pressed="false" data-filtro="Hostelería">Hostelería</button><button type="button" aria-pressed="false" data-filtro="Parkings">Parkings</button><button type="button" aria-pressed="false" data-filtro="Reformas">Reformas</button><button type="button" aria-pressed="false" data-filtro="Sector sanitario">Sector sanitario</button></div>
+      <div data-obras="lista">
+      <article class="proyecto" id="reforma-enrique-villar" data-categoria="Reformas">
+        <header><h2 class="revelar">Reforma Enrique Villar</h2><span class="revelar">Reformas</span></header>
+        <div class="galeria">
+          <button type="button" class="revelar" aria-label="Ampliar foto 1 de Reforma Enrique Villar"><img src="/img/obras/reforma-enrique-villar-1.webp" alt="Reforma Enrique Villar, foto 1" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 2 de Reforma Enrique Villar"><img src="/img/obras/reforma-enrique-villar-2.webp" alt="Reforma Enrique Villar, foto 2" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 3 de Reforma Enrique Villar"><img src="/img/obras/reforma-enrique-villar-4.webp" alt="Reforma Enrique Villar, foto 3" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 4 de Reforma Enrique Villar"><img src="/img/obras/reforma-enrique-villar-5.webp" alt="Reforma Enrique Villar, foto 4" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 5 de Reforma Enrique Villar"><img src="/img/obras/reforma-enrique-villar-6.webp" alt="Reforma Enrique Villar, foto 5" width="864" height="864" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="proyecto" id="reforma-plaza-mayor" data-categoria="Reformas">
+        <header><h2 class="revelar">Reforma Plaza Mayor</h2><span class="revelar">Reformas</span></header>
+        <div class="galeria">
+          <button type="button" class="revelar" aria-label="Ampliar foto 1 de Reforma Plaza Mayor"><img src="/img/obras/reforma-plaza-mayor-1.webp" alt="Reforma Plaza Mayor, foto 1" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 2 de Reforma Plaza Mayor"><img src="/img/obras/reforma-plaza-mayor-3.webp" alt="Reforma Plaza Mayor, foto 2" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 3 de Reforma Plaza Mayor"><img src="/img/obras/reforma-plaza-mayor-4.webp" alt="Reforma Plaza Mayor, foto 3" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 4 de Reforma Plaza Mayor"><img src="/img/obras/reforma-plaza-mayor-6.webp" alt="Reforma Plaza Mayor, foto 4" width="864" height="864" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="proyecto" id="reforma-camino-garres" data-categoria="Reformas">
+        <header><h2 class="revelar">Reforma Camino de los Garres</h2><span class="revelar">Reformas</span></header>
+        <div class="galeria">
+          <button type="button" class="revelar" aria-label="Ampliar foto 1 de Reforma Camino de los Garres"><img src="/img/obras/reforma-garres-1.webp" alt="Reforma Camino de los Garres, foto 1" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 2 de Reforma Camino de los Garres"><img src="/img/obras/reforma-garres-3.webp" alt="Reforma Camino de los Garres, foto 2" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 3 de Reforma Camino de los Garres"><img src="/img/obras/reforma-garres-5.webp" alt="Reforma Camino de los Garres, foto 3" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 4 de Reforma Camino de los Garres"><img src="/img/obras/reforma-garres-7.webp" alt="Reforma Camino de los Garres, foto 4" width="864" height="864" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="proyecto" id="cafeteria-eh" data-categoria="Hostelería">
+        <header><h2 class="revelar">Cafetería EH!</h2><span class="revelar">Hostelería</span></header>
+        <div class="galeria">
+          <button type="button" class="revelar" aria-label="Ampliar foto 1 de Cafetería EH!"><img src="/img/obras/cafeteria-eh-1.webp" alt="Cafetería EH!, foto 1" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 2 de Cafetería EH!"><img src="/img/obras/cafeteria-eh-4.webp" alt="Cafetería EH!, foto 2" width="864" height="864" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="proyecto" id="clinica-bilbao" data-categoria="Sector sanitario">
+        <header><h2 class="revelar">Clínica de diálisis Bilbao</h2><span class="revelar">Sector sanitario</span></header>
+        <div class="galeria">
+          <button type="button" class="revelar" aria-label="Ampliar foto 1 de Clínica de diálisis Bilbao"><img src="/img/obras/clinica-bilbao-1.webp" alt="Clínica de diálisis Bilbao, foto 1" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 2 de Clínica de diálisis Bilbao"><img src="/img/obras/clinica-bilbao-3.webp" alt="Clínica de diálisis Bilbao, foto 2" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 3 de Clínica de diálisis Bilbao"><img src="/img/obras/clinica-bilbao-4.webp" alt="Clínica de diálisis Bilbao, foto 3" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 4 de Clínica de diálisis Bilbao"><img src="/img/obras/clinica-bilbao-5.webp" alt="Clínica de diálisis Bilbao, foto 4" width="864" height="864" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="proyecto" id="parking-plaza-europa" data-categoria="Parkings">
+        <header><h2 class="revelar">Parking Plaza Europa</h2><span class="revelar">Parkings</span></header>
+        <div class="galeria">
+          <button type="button" class="revelar" aria-label="Ampliar foto 1 de Parking Plaza Europa"><img src="/img/obras/parking-plaza-europa-1.webp" alt="Parking Plaza Europa, foto 1" width="864" height="864" loading="lazy"></button>
+          <button type="button" class="revelar" aria-label="Ampliar foto 2 de Parking Plaza Europa"><img src="/img/obras/parking-plaza-europa-3.webp" alt="Parking Plaza Europa, foto 2" width="864" height="864" loading="lazy"></button>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  <dialog class="visor" aria-label="Foto ampliada"><button class="cerrar" type="button">Cerrar ✕</button><img src="" alt=""></dialog>
+
+  <section class="llamada">
+    <div class="contenedor">
+      <div>
+        <p class="antetitulo revelar">Hablemos</p>
+        <h2 class="revelar">¿Tienes una obra en mente?</h2>
+        <a class="telefono revelar" href="tel:+34968864094">968 864 094</a>
+        <div class="revelar"><a class="boton boton-naranja" href="/contacto/">Pedir presupuesto <span class="flecha" aria-hidden="true">→</span></a></div>
+      </div>
+      <figure class="figura revelar" aria-hidden="true">
+        <div data-figura="terrain"></div>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie-arriba">
+      <a class="marca" href="/"><img src="/img/logo.webp" alt="Zoilo Constructores, inicio" width="72" height="72"></a>
+      <p class="pie-lema">Comprometidos por un servicio de calidad para nuestros clientes.</p>
+    </div>
+    <div class="columnas">
+      <div>
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="tel:+34968864094">968 864 094</a></li>
+          <li><a href="mailto:info@zoiloconstructor.es">info@zoiloconstructor.es</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=37.966639,-1.105222" rel="noopener">Camino de los Garres, 39<br>30012 Murcia</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Web</h3>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/sectores/">Sectores</a></li>
+          <li><a href="/proyectos/">Proyectos</a></li>
+          <li><a href="/contacto/">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="/privacidad/">Privacidad</a></li>
+          <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/declaracion-de-accesibilidad/">Accesibilidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/zoiloconstructores/" rel="noopener">Instagram ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="pie-gigante" aria-hidden="true">ZOILO</p>
+    <div class="legal">
+      <span>© Construcciones Zoilo e Hijo, S.L. · CIF B30533418</span>
+      <span>Murcia · Construcción, reformas y mantenimiento</span>
+    </div>
+  </div>
+  <!-- Kit Digital: quitar solo cuando Carmen confirme que terminó la obligación de publicidad -->
+  <div class="kit">
+    <img src="/img/kit-digital.png" alt="Financiado por la Unión Europea, NextGenerationEU. Plan de Recuperación, Transformación y Resiliencia. Kit Digital" width="768" height="89" loading="lazy">
+  </div>
+</footer>
+</body>
+</html>
