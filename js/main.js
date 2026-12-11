@@ -79,6 +79,11 @@ if (fotos.length > 1 && control) {
   mostrar(0);
 }
 
+// «Más de N años»: años desde la fundación redondeados hacia abajo a 5 (46 → 45, 50 → 50)
+document.querySelectorAll('[data-anos-desde]').forEach((el) => {
+  el.textContent = Math.floor((new Date().getFullYear() - el.dataset.anosDesde) / 5) * 5;
+});
+
 // Contador de cifras de 0 al valor (idea de Count Up de react-bits)
 document.querySelectorAll('[data-contar]').forEach((el) => { el.textContent = '0'; });
 const contar = (el) => {
