@@ -2,43 +2,72 @@
   {
     "titulo": "Parking Plaza Europa",
     "sector": "Parkings",
-    "descripcion": "",
-    "fotos": ["/img/obras/parking-plaza-europa-1.webp", "/img/obras/parking-plaza-europa-3.webp"],
+    "fotos": [
+      "/img/obras/parking-plaza-europa-1.webp",
+      "/img/obras/parking-plaza-europa-3.webp"
+    ],
     "publicada": true
   },
   {
     "titulo": "Clínica de diálisis Bilbao",
     "sector": "Sector sanitario",
-    "descripcion": "",
-    "fotos": ["/img/obras/clinica-bilbao-1.webp", "/img/obras/clinica-bilbao-3.webp", "/img/obras/clinica-bilbao-4.webp", "/img/obras/clinica-bilbao-5.webp"],
+    "fotos": [
+      "/img/obras/clinica-bilbao-1.webp",
+      "/img/obras/clinica-bilbao-3.webp",
+      "/img/obras/clinica-bilbao-4.webp",
+      "/img/obras/clinica-bilbao-5.webp"
+    ],
     "publicada": true
   },
   {
     "titulo": "Cafetería EH!",
     "sector": "Hostelería",
-    "descripcion": "",
-    "fotos": ["/img/obras/cafeteria-eh-1.webp", "/img/obras/cafeteria-eh-4.webp"],
+    "fotos": [
+      "/img/obras/cafeteria-eh-1.webp",
+      "/img/obras/cafeteria-eh-4.webp"
+    ],
     "publicada": true
   },
   {
     "titulo": "Reforma Camino de los Garres",
     "sector": "Reformas",
-    "descripcion": "",
-    "fotos": ["/img/obras/reforma-garres-5.webp", "/img/obras/reforma-garres-1.webp", "/img/obras/reforma-garres-3.webp", "/img/obras/reforma-garres-7.webp"],
+    "fotos": [
+      "/img/obras/reforma-garres-5.webp",
+      "/img/obras/reforma-garres-1.webp",
+      "/img/obras/reforma-garres-3.webp",
+      "/img/obras/reforma-garres-7.webp"
+    ],
     "publicada": true
   },
   {
     "titulo": "Reforma Plaza Mayor",
     "sector": "Reformas",
-    "descripcion": "",
-    "fotos": ["/img/obras/reforma-plaza-mayor-1.webp", "/img/obras/reforma-plaza-mayor-3.webp", "/img/obras/reforma-plaza-mayor-4.webp", "/img/obras/reforma-plaza-mayor-6.webp"],
+    "fotos": [
+      "/img/obras/reforma-plaza-mayor-1.webp",
+      "/img/obras/reforma-plaza-mayor-3.webp",
+      "/img/obras/reforma-plaza-mayor-4.webp",
+      "/img/obras/reforma-plaza-mayor-6.webp"
+    ],
     "publicada": true
   },
   {
     "titulo": "Reforma Enrique Villar",
     "sector": "Reformas",
-    "descripcion": "",
-    "fotos": ["/img/obras/reforma-enrique-villar-1.webp", "/img/obras/reforma-enrique-villar-2.webp", "/img/obras/reforma-enrique-villar-4.webp", "/img/obras/reforma-enrique-villar-5.webp", "/img/obras/reforma-enrique-villar-6.webp"],
+    "fotos": [
+      "/img/obras/reforma-enrique-villar-1.webp",
+      "/img/obras/reforma-enrique-villar-2.webp",
+      "/img/obras/reforma-enrique-villar-4.webp",
+      "/img/obras/reforma-enrique-villar-5.webp",
+      "/img/obras/reforma-enrique-villar-6.webp"
+    ],
+    "publicada": true
+  },
+  {
+    "titulo": "PRUEBA PANEL (borrar)",
+    "sector": "Obra nueva",
+    "fotos": [
+      "/img/obras/forjado-1.webp"
+    ],
     "publicada": true
   }
 ]
